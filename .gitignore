@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Data (raw & cache may be large)
+data/raw/
+data/cache/
+
+# Keep processed data and outputs in git if desired — comment out to exclude
+# data/processed/
+# outputs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Pytest
+.pytest_cache/
